@@ -34,39 +34,39 @@
 
 [Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Администратор.drawio.png)
 
-[Ссылка на исходник](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Администратор.drawio)
+[Ссылка на исходник (формат drawio)](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Администратор.drawio)
 
 ## Диаграмма вариантов использования для роли Библиотекарь:
 ![](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Библиотекарь.drawio.png)
 
 [Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Библиотекарь.drawio.png)
 
-[Ссылка на исходник](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Библиотекарь.drawio)
+[Ссылка на исходник (формат drawio)](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Библиотекарь.drawio)
 
 ## Диаграмма вариантов использования для роли Стажёр:
 ![](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Стажёр.drawio.png)
 
 [Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Стажёр.drawio.png)
 
-[Ссылка на исходник](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Стажёр.drawio)
+[Ссылка на исходник (формат drawio)](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Стажёр.drawio)
 
 ## Диаграмма вариантов использования для роли Незарегистрированный читатель:
 ![](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Не%20зарегистрированный%20читатель.drawio.png)
 
 [Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Не%20зарегистрированный%20читатель.drawio.png)
 
-[Ссылка на исходник](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Не%20зарегистрированный%20читатель.drawio)
+[Ссылка на исходник (формат drawio)](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Не%20зарегистрированный%20читатель.drawio)
 
 ## Диаграмма вариантов использования для роли Читатель с неподтверждённой регистрацией:
 ![](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Читатель%20с%20неподтверждённой%20регистрацией.drawio.png)
 
 [Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Читатель%20с%20неподтверждённой%20регистрацией.drawio.png)
 
-[Ссылка на исходник](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Читатель%20с%20неподтверждённой%20регистрацией.drawio)
+[Ссылка на исходник (формат drawio)](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Читатель%20с%20неподтверждённой%20регистрацией.drawio)
 
 ## Диаграмма вариантов использования для роли Читатель с подтверждённой регистрацией:
 ![](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Читатель%20с%20подтверждённой%20регистрацией.drawio.png)
 
 [Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Читатель%20с%20подтверждённой%20регистрацией.drawio.png)
 
-[Ссылка на исходник](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Читатель%20с%20подтверждённой%20регистрацией.drawio)
+[Ссылка на исходник (формат drawio)](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Читатель%20с%20подтверждённой%20регистрацией.drawio)
