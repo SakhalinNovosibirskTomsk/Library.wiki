@@ -36,15 +36,15 @@
 ![](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Библиотекарь.drawio.png)
 
 ## Диаграмма вариантов использования для роли Стажёр:
-https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Стажёр.drawio.png
+![](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Стажёр.drawio.png)
 
 ## Диаграмма вариантов использования для роли Незарегистрированный читатель:
-https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Не%20зарегистрированный%20читатель.drawio.png
+![](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Не%20зарегистрированный%20читатель.drawio.png)
 
 ## Диаграмма вариантов использования для роли Читатель с неподтверждённой регистрацией:
-https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Читатель%20с%20неподтверждённой%20регистрацией.drawio.png
+![](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Читатель%20с%20неподтверждённой%20регистрацией.drawio.png)
 
 ## Диаграмма вариантов использования для роли Читатель с подтверждённой регистрацией:
-https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Читатель%20с%20подтверждённой%20регистрацией.drawio.png
+![](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Читатель%20с%20подтверждённой%20регистрацией.drawio.png)
 
 Исходники схем можно взять здесь: [https://github.com/den3011den/Library/tree/main/Docs](https://github.com/den3011den/Library/tree/main/Docs)
