@@ -30,4 +30,4 @@
 * Сервис бронирования книг
 
 ## Диаграмма вариантов использования для роли Администратор:
-![111](https://disk.yandex.ru/i/HjazVca_L6GT6A)
+![](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Администратор.drawio.png)
