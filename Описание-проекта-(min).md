@@ -29,26 +29,26 @@
 * Сервис регистрации фактов оборота книг (списание книг, выдача книг, возврат книг)
 * Сервис бронирования книг
 
-## Диаграмма вариантов использования для роли Администратор:
-![](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Администратор.drawio.png)
+## Диаграмма вариантов использования для роли Администратор v2:
+![](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Администратор_v2.drawio.png)
 
-[Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Администратор.drawio.png)
+[Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Администратор_v2.drawio.png)
 
-[Ссылка на исходник (формат drawio)](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Администратор.drawio)
+[Ссылка на исходник (формат drawio)](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Администратор_v2.drawio)
 
-## Диаграмма вариантов использования для роли Библиотекарь:
-![](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Библиотекарь.drawio.png)
+## Диаграмма вариантов использования для роли Библиотекарь v2:
+![](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Библиотекарь_V2.drawio.png)
 
-[Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Библиотекарь.drawio.png)
+[Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Библиотекарь_V2.drawio.png)
 
 [Ссылка на исходник (формат drawio)](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Библиотекарь.drawio)
 
 ## Диаграмма вариантов использования для роли Стажёр:
-![](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Стажёр.drawio.png)
+![](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Стажёр_V2.drawio.png)
 
-[Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Стажёр.drawio.png)
+[Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Стажёр_V2.drawio.png)
 
-[Ссылка на исходник (формат drawio)](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Стажёр.drawio)
+[Ссылка на исходник (формат drawio)](https://github.com/den3011den/Library/blob/main/Docs/Use-case%20Стажёр_V2.drawio)
 
 ## Диаграмма вариантов использования для роли Незарегистрированный читатель:
 ![](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Не%20зарегистрированный%20читатель.drawio.png)
