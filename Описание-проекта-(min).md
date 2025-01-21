@@ -70,3 +70,8 @@
 [Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Читатель%20с%20подтверждённой%20регистрацией_v2.drawio.png)
 
 [Ссылка на исходник (формат drawio)](https://github.com/den3011den/Library/blob/main/Docs/Use%20case%20-%20Читатель%20с%20подтверждённой%20регистрацией_v2.drawio)
+
+## Схема БД:
+[Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Db-schema.png)
+
+[Ссылка на исходник (формат drawio)](https://github.com/den3011den/Library/blob/main/Docs/Db-schema.drawio)
