@@ -9,7 +9,7 @@
 ## БД сервиса Calalog
 
 ### ER-диаграмма
-![ER-диаграмма БД сервиса Calalog](https://github.com/den3011den/Library/blob/main/Docs/Services/Calalog/БД%20сервиса%20Calalog.drawio.png)
+[![ER-диаграмма БД сервиса Catalog](https://github.com/den3011den/Library/blob/main/Docs/Services/Calalog/БД%20сервиса%20Calalog.drawio.png)](https://github.com/den3011den/Library/blob/main/Docs/Services/Calalog/БД%20сервиса%20Calalog.drawio.png)
 [Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Services/Calalog/БД%20сервиса%20Calalog.drawio.png)
 
 [Ссылка на исходник схемы](https://github.com/den3011den/Library/blob/main/Docs/Services/Calalog/БД%20сервиса%20Calalog.drawio)
