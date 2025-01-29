@@ -1,6 +1,6 @@
 ## Диаграмма вариантов использования сервиса Catalog
 
-![Диаграмма вариантов использования сервиса Catalog](https://github.com/den3011den/Library/blob/main/Docs/Services/Calalog/UseCases%20сервиса%20Catalog.drawio.png)
+[Ссылка на картинку]![Диаграмма вариантов использования сервиса Catalog](https://github.com/den3011den/Library/blob/main/Docs/Services/Calalog/UseCases%20сервиса%20Catalog.drawio.png)(https://github.com/den3011den/Library/blob/main/Docs/Services/Calalog/UseCases%20сервиса%20Catalog.drawio.png)
 [Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Services/Calalog/UseCases%20сервиса%20Catalog.drawio.png)
 
 [Ссылка на исходник схемы](https://github.com/den3011den/Library/blob/main/Docs/Services/Calalog/UseCases%20сервиса%20Catalog.drawio)
