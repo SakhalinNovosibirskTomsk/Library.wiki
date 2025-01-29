@@ -1,5 +1,18 @@
+## Диаграмма вариантов использования сервиса Fatcs
+
+[![Диаграмма вариантов использования сервиса Facts](https://github.com/den3011den/Library/blob/main/Docs/Services/Facts/UseCases%20сервиса%20Facts.drawio.png)](https://github.com/den3011den/Library/blob/main/Docs/Services/Facts/UseCases%20сервиса%20Facts.drawio.png)
+[Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Services/Facts/UseCases%20сервиса%20Facts.drawio.png)
+
+[Ссылка на исходник схемы](https://github.com/den3011den/Library/blob/main/Docs/Services/Facts/UseCases%20сервиса%20Facts.drawio)
 
 ## БД сервиса Facts
+
+### ER-диаграмма
+[![ER-диаграмма БД сервиса Facts](https://github.com/den3011den/Library/blob/main/Docs/Services/Facts/БД%20сервиса%20Facts.drawio.png)](https://github.com/den3011den/Library/blob/main/Docs/Services/Facts/БД%20сервиса%20Facts.drawio.png)
+[Ссылка на картинку](https://github.com/den3011den/Library/blob/main/Docs/Services/Facts/БД%20сервиса%20Facts.drawio.png)
+
+[Ссылка на исходник схемы](https://github.com/den3011den/Library/blob/main/Docs/Services/Facts/БД%20сервиса%20Facts.drawio)
+
 
 ### Табличное описание
 
